@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing Table</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+  background-color: #444;
+  font-family: Arial, sans-serif;
+  padding: 40px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.pricing-table {
+  width: 100%;
+  max-width: 1000px;
+  border-collapse: collapse;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  background-color: white;
+  
+}
+
+th, td {
+  padding: 15px;
+  border: 0px solid #ddd;
+  font-size: 14px;
+
+  
+}
+
+thead th {
+  position: relative;
+  font-size: 18px;
+  color: white;
+
+ 
+  font-weight: bold;
+}
+
+.title-col {
+  background: #f5f5f5;
+  color: #333;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.starter {
+  background-color: #2db2ea;
+}
+
+.econo {
+  background-color: #1ca8dd;
+}
+
+.standard {
+  background-color: #0e79c6;
+}
+
+.professional {
+  background-color: #0b4a8f;
+}
+
+.price {
+  display: block;
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+.price small {
+  font-size: 14px;
+  color: #eee;
+}
+
+.footer td {
+  padding-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #f0f0f0;
+  color: #333;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #ccc;
+}
+
+
+  </style>
+</head>
+<body>
+  <table class="pricing-table">
+    <thead>
+      <tr>
+        <th class="title-col">Choose your plan</th>
+        <th class="starter">Starter<br><span class="price">$10<br><small>per month</small></span></th>
+        <th class="econo">Econo<br><span class="price">$30<br><small>per month</small></span></th>
+        <th class="standard hot">Standard<br><span class="price">$59<br><small>per month</small></span></th>
+        <th class="professional hot">Professional<br><span class="price">$99<br><small>per month</small></span></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Amount of space</td>
+        <td>10GB</td>
+        <td>30GB</td>
+        <td>100GB</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>Bandwidth per month</td>
+        <td>100GB</td>
+        <td>200GB</td>
+        <td>500GB</td>
+        <td>1000GB</td>
+      </tr>
+      <tr>
+        <td>No. of e-mail accounts</td>
+        <td>1</td>
+        <td>10</td>
+        <td>50</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>No. of MySql databases</td>
+        <td>1</td>
+        <td>10</td>
+        <td>50</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <td>24h support</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>Support tickets per mo.</td>
+        <td>1</td>
+        <td>3</td>
+        <td>5</td>
+        <td>10</td>
+      </tr>
+      <tr class="footer">
+        <td></td>
+        <td><button>Sign up!</button></td>
+        <td><button>Sign up!</button></td>
+        <td><button>Sign up!</button></td>
+        <td><button>Sign up!</button></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
